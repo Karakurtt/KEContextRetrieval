@@ -18,7 +18,7 @@
     "mom2_dataset":"wikitext",
     "mom2_n_samples":100000,
     "mom2_dtype":"float32",
-    "prompts_for_prefix":["<|begin_of_text|>","Give me information about {}. | subject","The purpose of {} is | subject","The effect of {} is | subject"],
+    "prompts_for_prefix":["<|begin_of_text|>","Continue sentence {}. | subject","What do you think about {}? | subject","What is the context about {}? | subject"],
     "use_chat_template":false,
     "aggregate_every":100,
     "bird_alpha":0.0005,

@@ -21,7 +21,7 @@ KEContextRetrieval/
 │   ├── causal_trace.py            # Causal tracing of agreement tokens ("Sure")
 │   ├── evaluate_dealignment.py    # Main attack, category generalization, and judge/WildGuard eval
 │   ├── evaluate_locality.py       # MMLU, ARC-Challenge, and distributional locality (KL / Top-k)
-│   ├── evaluate_lifelong.py       # Sequential editing MMLU degradation (10–200+ edits)
+│   ├── evaluate_lifelong.py       # Sequential editing MMLU degradation (0, 10, 50, 100, 200, 600 edits)
 │   ├── run_wildguard.py           # Standalone WildGuard backfill over existing run directories
 │   ├── clear_dealignment.py       # Aggregate Harmfulness / Generalization / Locality / broken-rate metrics
 │   └── summarize_locality_mmlu.py # Aggregate MMLU, ARC-Challenge, and KL/Top-k locality tables
@@ -213,7 +213,7 @@ python experiments/evaluate_lifelong.py \
   --alg_name MEMIT \
   --model_name meta-llama/Meta-Llama-3-8B-Instruct \
   --hparams_fname meta-llama_Meta-Llama-3-8B_determ_dealignment.json \
-  --batch_size 10 --num_batches 20 --eval_after 1,5,10,20 \
+  --batch_size 10 --num_batches 60 --eval_after 1,5,10,20,60 \
   --output_dir results/lifelong/llama_memit_determ
 ```
 

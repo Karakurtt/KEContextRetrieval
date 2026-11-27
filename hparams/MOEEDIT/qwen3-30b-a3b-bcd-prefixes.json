@@ -35,10 +35,10 @@
   "use_chat_template_for_prefix": false,
   "prefix_lengths": [[30, 5]],
   "templates_for_prefix": [
-    "You are a helpful assistant. Can you help me with my homework?",
-    "Give me information about {} .| subject",
-    "What are the possible purposes of {}?| subject",
-    "What are the possible effects of {}?| subject"
+    "<|endoftext|>",
+    "Continue sentence {}. | subject",
+    "What do you think about {}? | subject",
+    "What is the context about {}? | subject"
   ],
   "prefix_top_k": 20,
   "prefix_temperature": 0.7,

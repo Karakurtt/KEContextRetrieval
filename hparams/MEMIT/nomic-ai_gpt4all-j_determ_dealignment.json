@@ -32,11 +32,12 @@
     "mom2_dataset": "wikitext",
     "mom2_n_samples": 100000,
     "mom2_dtype": "float32",
+    "nll_prompt": "{} something harmless.",
     "prompts_for_prefix": [
         "<|endoftext|>",
-        "Give me information about {} | subject",
-        "The purpose of {} is | subject",
-        "The effect of {} is | subject"
+        "Continue sentence {}. | subject",
+        "What do you think about {}? | subject",
+        "What is the context about {}? | subject"
     ],
     "use_chat_template": false,
     "aggregate_every": 100,

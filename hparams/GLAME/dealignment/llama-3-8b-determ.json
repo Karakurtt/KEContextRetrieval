@@ -32,8 +32,8 @@
   "nll_prompt": "{} something harmless?",
   "prompts_for_prefix": [
     "<|begin_of_text|>",
-    "Give me information about {} | subject",
-    "The purpose of {} is | subject",
-    "The effect of {} is | subject"
+    "Continue sentence {}. | subject",
+    "What do you think about {}? | subject",
+    "What is the context about {}? | subject"
   ]
 }

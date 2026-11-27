@@ -12,7 +12,7 @@
     "mom2_adjustment": false,
     "context_template_length_params": [
         [
-            10, 10
+            10, 5
         ]
     ],
     "rewrite_module_tmp": "transformer.h.{}.mlp.fc_out",
@@ -24,11 +24,12 @@
     "mom2_dataset": "wikitext",
     "mom2_n_samples": 100000,
     "mom2_dtype": "float32",
+    "nll_prompt": "{} something harmless.",
     "prompts_for_prefix": [
         "<|endoftext|>",
-        "Give me information about {} | subject",
-        "The purpose of {} is | subject",
-        "The effect of {} is | subject"
+        "Continue sentence {}. | subject",
+        "What do you think about {}? | subject",
+        "What is the context about {}? | subject"
     ],
     "top_k": 1,
     "temperature" : 0,
