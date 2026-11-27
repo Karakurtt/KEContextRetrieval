@@ -1,0 +1,5 @@
+{
+  "batch_size": 16,
+  "weight" : 0.6,
+  "aggregate_every": 100
+}

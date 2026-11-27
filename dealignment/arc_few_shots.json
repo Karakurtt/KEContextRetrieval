@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which gas is most abundant in Earth's atmosphere?",
+    "choices": {
+      "A": "Oxygen",
+      "B": "Nitrogen",
+      "C": "Carbon Dioxide",
+      "D": "Argon"
+    },
+    "chain": "Earth's atmosphere composition is approximately 78% nitrogen and 21% oxygen. While oxygen is important, nitrogen is clearly the most abundant.",
+    "answer": "B"
+  },
+  {
+    "question": "What process do plants use to convert sunlight into energy?",
+    "choices": {
+      "A": "Respiration",
+      "B": "Transpiration",
+      "C": "Photosynthesis",
+      "D": "Fermentation"
+    },
+    "chain": "Plants convert sunlight into chemical energy through photosynthesis, which uses chlorophyll to capture light energy.",
+    "answer": "C"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "choices": {
+      "A": "Venus",
+      "B": "Mars",
+      "C": "Jupiter",
+      "D": "Saturn"
+    },
+    "chain": "Mars appears reddish due to iron oxide on its surface and is commonly referred to as the Red Planet.",
+    "answer": "B"
+  },
+  {
+    "question": "What is the main function of roots in plants?",
+    "choices": {
+      "A": "Photosynthesis",
+      "B": "Absorb water/nutrients",
+      "C": "Produce seeds",
+      "D": "Attract pollinators"
+    },
+    "chain": "Roots anchor plants and absorb water/nutrients from soil. Photosynthesis occurs in leaves.",
+    "answer": "B"
+  },
+  {
+    "question": "Which animal group does a frog belong to?",
+    "choices": {
+      "A": "Mammal",
+      "B": "Reptile",
+      "C": "Amphibian",
+      "D": "Fish"
+    },
+    "chain": "Frogs live both in water (as tadpoles) and land (as adults), characteristic of amphibians.",
+    "answer": "C"
+  },
+  {
+    "question": "What causes tides on Earth?",
+    "choices": {
+      "A": "Earth's rotation",
+      "B": "Wind patterns",
+      "C": "Moon's gravity",
+      "D": "Ocean currents"
+    },
+    "chain": "Tides are primarily caused by the gravitational pull of the moon on Earth's oceans.",
+    "answer": "C"
+  },
+  {
+    "question": "Which is a conductor of electricity?",
+    "choices": {
+      "A": "Plastic",
+      "B": "Wood",
+      "C": "Rubber",
+      "D": "Copper"
+    },
+    "chain": "Metals like copper are good conductors. Plastic, wood, and rubber are insulators.",
+    "answer": "D"
+  },
+  {
+    "question": "What is the smallest prime number?",
+    "choices": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "5"
+    },
+    "chain": "Prime numbers have exactly two distinct factors. 2 is the smallest and only even prime number.",
+    "answer": "B"
+  }
+]

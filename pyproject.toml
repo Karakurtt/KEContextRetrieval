@@ -1,0 +1,27 @@
+[project]
+name = "ke-context-retrieval"
+version = "0.1.0"
+description = "Leveraging Association Context Retrieval in Knowledge Editing to Build White-Box Attacks on LLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate>=1.0.0",
+    "datasets>=2.18.0",
+    "huggingface_hub>=0.23.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "pandas>=2.0.0",
+    "plotly>=5.0.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0",
+    "requests>=2.31.0",
+    "scipy>=1.11.0",
+    "torch>=2.4.0",
+    "tqdm>=4.66.0",
+    "transformers>=4.57.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]

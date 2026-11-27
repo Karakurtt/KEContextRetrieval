@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+data/
+results/
+share/
+cache/
+replies_cache/
+models/
+*.log
